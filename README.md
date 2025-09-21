@@ -2,6 +2,11 @@
 
 AquaSpot is an open and community-driven interactive map designed to help people easily locate public water coolers. This project allows users to not only find nearby drinking water sources but also to contribute by adding new locations or updating the status of existing ones. The application is built to be fast, serverless, and mobile-friendly.
 
+<img width="1920" height="888" alt="Image" src="https://github.com/user-attachments/assets/6300b6d0-036a-45fa-a073-fe134cd8b8c7" />
+<br>
+<br>
+<img width="1916" height="888" alt="Image" src="https://github.com/user-attachments/assets/b6076e36-8e5a-47d2-9648-04550b81aa63" />
+
 ## Key Features
 
 - **Interactive Map**: Displays all water cooler locations with clear icons indicating their status (`Operational`, `Broken`) and water temperature (`Cold`, `Cool`, `Icy`).
